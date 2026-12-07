@@ -151,9 +151,10 @@ describe('owned library', () => {
 
   it('rejects duplicate reading records instead of silently overwriting one', () => {
     const reading = books[0] as ReadingBook
+    const normalizedDuplicate = `978-${reading.isbn.slice(3, 4)}-${reading.isbn.slice(4, 9)}-${reading.isbn.slice(9)}`
     expect(() => joinLibraryAndReading(library as LibraryBook[], [
       reading,
-      { ...reading, isbn: '978-1-7890-9649-1' },
+      { ...reading, isbn: normalizedDuplicate },
     ])).toThrow('Duplicate reading ISBN')
   })
 })
