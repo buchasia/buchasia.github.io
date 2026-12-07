@@ -223,5 +223,14 @@
     "format": "board book",
     "language": "English",
     "numberOfPages": 32
+  },
+  {
+    "title": "The Locked Door",
+    "author": "Freida McFadden",
+    "isbn": "9781464221354",
+    "genre": "mystery",
+    "format": "paperback",
+    "language": "English",
+    "numberOfPages": 320
   }
 ]
